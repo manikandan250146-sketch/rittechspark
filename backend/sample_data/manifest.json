@@ -1,0 +1,25 @@
+[
+  {
+    "id": "sample_drone_video",
+    "title": "Sample Flood Drone Video (Georeferenced AOI)",
+    "description": "Synthetic aerial drone sweep over inundated urban corridor with before/after context.",
+    "filename": "sample_flood_drone.mp4",
+    "media_type": "video",
+    "source_type": "sample_dataset",
+    "latitude": 13.0067,
+    "longitude": 80.2206,
+    "aoi_radius_m": 1200.0
+  },
+  {
+    "id": "sample_flood_before_after",
+    "title": "Urban Flood Before & After Pair (EXIF GPS)",
+    "description": "Paired pre-flood baseline and post-flood scene with embedded EXIF GPS coordinates.",
+    "filename": "sample_flood_urban.jpg",
+    "before_filename": "sample_before_urban.jpg",
+    "media_type": "image",
+    "source_type": "sample_dataset",
+    "latitude": 13.0067,
+    "longitude": 80.2206,
+    "aoi_radius_m": 1200.0
+  }
+]
